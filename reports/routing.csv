@@ -1,0 +1,2 @@
+model,train,validation,tested,cutoff,majority_accuracy,accuracy,macro_f1,auto,auto_correct,review,auto_accuracy
+Linear SVM,5016,1255,1635,0.26963638902836645,0.14678899082568808,0.8483180428134557,0.8490821965734688,1399,1265,236,0.90421729807005
